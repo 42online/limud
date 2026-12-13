@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>יהושע ג-ה למבחן</title>
+<meta name="claude:search" content="דף לימוד ומשחקי חזרה למבחן על ספר יהושע, פרקים ג עד ה, לכיתה ג. קוראים כרטיסים לפי נושא ועונים על בדיקה קצרה, ואז משחקים חידון, כרטיסיות, נכון או לא נכון, זוגות, סידור ושינון פסוקים. בסוף יש מבחן לדוגמה וחזרה על הטעויות. איור של מעבר הירדן, בדומה לאפליקציות של כרטיסיות וטריוויה.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Rubik:wght@400;500;700&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1320);--ink:light-dark(#141a2e,#eef1f8);--mute:light-dark(#566078,#a7b0c4);--soft:light-dark(#eef3fc,#182035);--line:light-dark(#d8e0ee,#2b3552);--hero:light-dark(#1d5fd1,#173f8c);--btn:light-dark(#1d5fd1,#3a72e0);--ok:light-dark(#127a3a,#5ee08f);--okbg:light-dark(#e2f5e9,#12301f);--bad:light-dark(#c0262d,#ff8a8a);--badbg:light-dark(#fde6e6,#3a1719);--mark:light-dark(#fff0b0,#4a3c08);--gold:#f5c230}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Secular One",Rubik,sans-serif;font-weight:400;line-height:1.15;margin:0}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button:disabled{cursor:default}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.band>*{max-width:1100px;margin-inline:auto}
+.alt{background:var(--soft)}
+.hero{background:var(--hero);color:#fff}
+.hin{padding:clamp(24px,4vw,44px) max(5vw,16px) 14px;max-width:1100px;margin-inline:auto}
+.up{display:inline-flex;align-items:center;gap:4px;color:#fff;text-decoration:none;background:rgba(255,255,255,.16);border-radius:12px;min-height:44px;padding:0 14px 0 16px;margin-bottom:14px;font-size:16px}
+.up svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round}
+.hi{font-size:19px;opacity:.92;margin-bottom:2px}
+.hero h1{font-size:clamp(42px,7vw,64px);line-height:1.05}
+.sub{margin:10px 0 18px;max-width:40em;font-size:18px;opacity:.95}
+.prog{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.bar{height:12px;flex:1 1 180px;max-width:360px;background:rgba(255,255,255,.25);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:99px;transition:width .4s}
+.pts{display:inline-flex;align-items:center;gap:6px;font-weight:700}
+.pts svg{width:22px;height:22px;fill:var(--gold)}
+.scene{display:block;width:100%;height:clamp(170px,30vh,300px)}
+.sec{font-size:clamp(28px,4vw,38px);margin-bottom:6px}
+.lead{color:var(--mute);margin-bottom:20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.tile{display:flex;align-items:center;gap:14px;text-align:start;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:14px;min-height:84px;transition:transform .15s,border-color .15s}
+.tile:hover{border-color:var(--c);transform:translateY(-2px)}
+.let{flex:none;width:52px;height:52px;border-radius:14px;background:var(--c);color:#fff;display:grid;place-items:center;font:28px "Secular One",sans-serif}
+.tt{flex:1;display:flex;flex-direction:column}.tt b{font-size:18px}.tt small{color:var(--mute);font-size:14px}
+.ok{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ok);display:grid;place-items:center}
+.ok svg{width:20px;height:20px;fill:none;stroke:var(--bg);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.gm{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:start;border:0;border-radius:20px;padding:18px;background:var(--c);color:#fff;min-height:160px;transition:transform .15s}
+.gm:hover{transform:translateY(-3px)}
+.gm svg{width:42px;height:42px;margin-bottom:4px}
+.gm b{font:25px/1.1 "Secular One",sans-serif}
+.gm small{opacity:.92;font-size:15px}
+.gm em{font-style:normal;margin-top:auto;background:rgba(255,255,255,.2);border-radius:99px;padding:2px 12px;font-size:14px}
+.wide2{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.top{background:var(--hero);color:#fff;display:flex;align-items:center;gap:12px;padding:10px max(4vw,16px);position:sticky;top:0;z-index:5}
+.top>div{flex:1}
+.top h1{font-size:clamp(21px,4vw,28px)}
+.top p{font-size:14px;opacity:.85}
+.back{background:rgba(255,255,255,.16);border:0;border-radius:12px;min-height:44px;padding:0 14px 0 16px;display:flex;align-items:center;gap:4px;color:#fff;flex:none}
+.back svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round}
+.wrap{max-width:780px;margin:0 auto;padding:22px 16px 64px}
+.card{background:var(--bg);border:2px solid var(--line);border-radius:22px;overflow:hidden}
+.qh{background:var(--c,#1d5fd1);color:#fff;padding:20px clamp(18px,4vw,28px)}
+.qh h2{font-size:clamp(22px,3.6vw,28px);line-height:1.3}
+.qh small{display:block;opacity:.88;font-size:14px;margin-bottom:4px}
+.cb{padding:20px clamp(18px,4vw,28px) 24px}
+.ans{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.ans li{padding-inline-start:20px;position:relative}
+.ans li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--c,#1d5fd1)}
+.ans.num{counter-reset:n}
+.ans.num li{padding-inline-start:44px;counter-increment:n;min-height:30px}
+.ans.num li::before{content:counter(n);width:30px;height:30px;top:0;display:grid;place-items:center;color:#fff;font-weight:700;font-size:15px}
+.ans b{background:var(--mark);padding:0 4px;border-radius:5px}
+.verse{font-family:"Frank Ruhl Libre",serif;font-size:clamp(25px,4.6vw,33px);line-height:1.7;text-align:center;font-weight:500}
+.verse p{margin:6px 0}
+.camps{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:6px;margin-bottom:20px;font-size:15px;text-align:center}
+.camps b{font-weight:700;padding:6px 2px;color:var(--mute)}
+.camps span{font-weight:700;text-align:start;padding:8px 6px 8px 0;align-self:center}
+.camps i{font-style:normal;border-radius:10px;padding:8px 2px;font-weight:500}
+.camps .y{background:var(--okbg);color:var(--ok)}.camps .x{background:var(--badbg);color:var(--bad)}
+.say{margin-top:20px;display:inline-flex;gap:8px;align-items:center;border:2px solid var(--line);background:var(--soft);border-radius:99px;min-height:44px;padding:0 16px;font-size:16px}
+.say svg{width:20px;height:20px}
+.steps{display:flex;gap:6px;margin-bottom:14px}
+.steps i{flex:1;height:8px;border-radius:9px;background:var(--line)}
+.steps i.d{background:var(--ok)}.steps i.c{background:var(--btn)}
+.nav{display:flex;gap:12px;margin-top:18px}
+.nav .btn{flex:1}
+.btn{min-height:54px;border:0;border-radius:16px;background:var(--btn);color:#fff;font-weight:700;font-size:18px;padding:0 20px}
+.btn.wide{width:100%;margin-top:14px}
+.btn.ghost{background:var(--soft);color:var(--ink);border:2px solid var(--line)}
+.btn.good{background:#15803d}.btn.bad{background:#c0262d}
+.btn:disabled{opacity:.4}
+.opts{display:grid;gap:10px}
+.opt{text-align:start;min-height:56px;border:2px solid var(--line);background:var(--bg);border-radius:14px;padding:12px 16px;font-size:17px}
+.opt:hover:not(:disabled){border-color:var(--btn)}
+.opt.r{border-color:var(--ok);background:var(--okbg)}
+.opt.w{border-color:var(--bad);background:var(--badbg)}
+.fb{margin-top:14px;padding:14px 16px;border-radius:14px}
+.fb.r{background:var(--okbg)}.fb.w{background:var(--badbg)}
+.fb strong{display:block;font-size:20px;color:var(--ok)}.fb.w strong{color:var(--bad)}
+.count{display:flex;align-items:center;gap:12px;margin-bottom:14px;color:var(--mute);font-size:15px}
+.count .bar{background:var(--line)}
+.count b{font-size:22px;color:var(--ink)}
+.pick{font-size:26px;margin-bottom:16px}
+.flipc{cursor:pointer}
+.flipc .qh{min-height:180px;display:flex;flex-direction:column;justify-content:center}
+.hint{display:block;margin-top:14px;font-size:15px;opacity:.85}
+.turn{animation:turn .34s ease}
+@keyframes turn{50%{transform:scaleX(.02)}}
+.big2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.big2 .btn{min-height:84px;font-size:24px}
+.tfc .qh{min-height:170px;display:flex;align-items:center}
+.fr{animation:fr .45s}.fw{animation:fw .45s}
+@keyframes fr{0%{box-shadow:0 0 0 6px var(--ok)}100%{box-shadow:0 0 0 0 transparent}}
+@keyframes fw{0%{box-shadow:0 0 0 6px var(--bad)}100%{box-shadow:0 0 0 0 transparent}}
+.mt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.col{display:grid;gap:10px;align-content:start}
+.mi{min-height:64px;border:2px solid var(--line);border-radius:14px;background:var(--bg);padding:8px 10px;font-size:16px;line-height:1.35}
+.mi.a{font-weight:700;background:var(--soft)}
+.mi.sel{border-color:var(--btn);box-shadow:0 0 0 2px var(--btn) inset}
+.mi.done{background:var(--okbg);border-color:var(--ok);opacity:.65}
+.shake{animation:sh .35s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.slots{display:grid;gap:8px;margin-bottom:16px}
+.slot{min-height:54px;border:2px dashed var(--line);border-radius:14px;display:flex;align-items:center;gap:12px;padding:6px 12px;background:var(--bg);text-align:start}
+.slot:not(:disabled){border-style:solid}
+.slot b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:15px}
+.slot.r{border-color:var(--ok);background:var(--okbg)}.slot.w{border-color:var(--bad);background:var(--badbg)}
+.pool{display:flex;flex-wrap:wrap;gap:10px}
+.pc{min-height:50px;border:2px solid var(--btn);border-radius:14px;background:var(--soft);padding:6px 14px;font-weight:500}
+.lv{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.chip{min-height:44px;border-radius:99px;border:2px solid var(--line);background:var(--bg);padding:0 18px}
+.chip.on{background:var(--btn);border-color:var(--btn);color:#fff}
+.bk{font-family:"Frank Ruhl Libre",serif;font-size:clamp(23px,5vw,33px);line-height:2.1;text-align:center;font-weight:500}
+.bk .h{display:inline-block;min-width:3em;border-bottom:3px solid var(--line);margin:0 3px;line-height:1.3}
+.bk .cur{border-color:var(--btn);background:var(--soft);border-radius:6px 6px 0 0}
+.bk .nw{color:var(--ok)}
+.bank{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.wb{font-family:"Frank Ruhl Libre",serif;font-size:24px;min-height:54px;padding:0 16px;border-radius:14px;border:2px solid var(--line);background:var(--soft)}
+.done{text-align:center;padding:24px 0}
+.medal{width:116px;height:116px;margin:0 auto 18px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
+.medal svg{width:62px;height:62px;fill:#fff}
+.done h2{font-size:clamp(30px,5vw,44px);margin-bottom:10px}
+.done p{max-width:34em;margin-inline:auto;color:var(--mute)}
+.done ul{text-align:start;max-width:34em;margin:16px auto 0;padding:0;list-style:none;display:grid;gap:8px}
+.done li{background:var(--soft);border-radius:12px;padding:10px 14px}
+.done li small{display:block;color:var(--mute)}
+.modal{position:fixed;inset:0;background:rgba(10,15,30,.55);display:grid;place-items:center;padding:16px;z-index:20}
+.modal>div{background:var(--bg);border-radius:22px;padding:24px;max-width:460px;width:100%}
+.modal h2{font-size:26px;margin-bottom:8px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;z-index:30;max-width:calc(100% - 32px);font-size:15px}
+.intro p{margin-bottom:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"><header class="hero"><div class="hin"><h1>ספר יהושע</h1><p class="sub">טוען…</p></div></header></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const KEY='joshua3-5-study-v1';
+let S={done:{},mist:[],pts:0,best:{}};
+try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x)S=Object.assign(S,x)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let tick=0,warned=false;
+
+/* ---------- content ---------- */
+const V=[`הִתְקַדָּשׁוּ כִּי מָחָר יַעֲשֶׂה ה' בְּקִרְבְּכֶם נִפְלָאוֹת`,`כִּי יִשְׁאָלוּן בְּנֵיכֶם מָחָר לֵאמֹר מָה הָאֲבָנִים הָאֵלֶּה לָכֶם`,`שַׁל נַעַלְךָ מֵעַל רַגְלֶךָ כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עֹמֵד עָלָיו קֹדֶשׁ הוּא`];
+const VREF=`שלושה פסוקים מפרקים ג, ד ו-ה`;
+
+const T=[
+{id:'a',t:`מתכוננים לעבור את הירדן`,r:`פרק ג, פסוקים א-יג`,c:'#1d7fc4',cards:[
+ {q:`מאיפה יצאו בני ישראל, ולאן הם הגיעו?`,a:[`הם יצאו מ<b>השיטים</b> והגיעו עד <b>נהר הירדן</b>.`,`הם לנו (ישנו) ליד הירדן, ואחרי <b>שלושה ימים</b> התכוננו לעבור.`]},
+ {q:`מה אמרו השוטרים לעם?`,a:[`כשתראו את <b>ארון הברית</b> והכהנים נושאים אותו, תלכו אחריו.`,`אבל אל תתקרבו לארון: תשמרו מרחק של <b>אלפיים אמה</b>.`,`למה? כדי שכולם יראו את הארון ואת הדרך, "כי לא עברתם בדרך מתמול שלשום": עוד לא הלכתם בדרך הזאת.`]},
+ {q:`מה אמר יהושע לעם לפני הנס?`,a:[`<b>"התקדשו, כי מחר יעשה ה' בקרבכם נפלאות"</b>.`,`כלומר: תתכוננו ותהיו טהורים, כי מחר ה' יעשה לכם נס גדול.`]},
+ {q:`מה הבטיח ה' ליהושע?`,a:[`"היום הזה אחל גדלך בעיני כל ישראל": מהיום כל העם יראה שיהושע הוא מנהיג גדול.`,`<b>"כאשר הייתי עם משה, אהיה עמך"</b>: ה' יהיה עם יהושע כמו שהיה עם משה.`]},
+ {q:`מה סיפר יהושע לעם שיקרה בירדן?`,a:[`כשכפות הרגליים של <b>הכהנים נושאי הארון</b> ייגעו במי הירדן, המים שיורדים מלמעלה ייעצרו ויעמדו <b>"נד אחד"</b>, כמו חומה.`,`ככה העם ידע <b>"כי אל חי בקרבכם"</b>: ה' נמצא איתם, והוא יגרש מפניהם את העמים שגרים בארץ.`]}]},
+{id:'b',t:`הנס בירדן`,r:`פרק ג, פסוקים יד-יז`,c:'#0e7c70',cards:[
+ {q:`מה קרה כשרגלי הכהנים נגעו במים?`,a:[`המים שירדו מלמעלה <b>נעצרו ועמדו כמו חומה</b>, רחוק מאוד, ליד העיר אדם.`,`המים שזרמו למטה, אל <b>ים המלח</b>, נגמרו. והירדן נשאר יבש.`]},
+ {q:`למה זה היה נס גדול במיוחד?`,a:[`<b>"והירדן מלא על כל גדותיו כל ימי קציר"</b>.`,`זה היה בזמן הקציר, באביב, כשבירדן יש הכי הרבה מים. ובכל זאת המים נעצרו.`]},
+ {q:`איפה עמדו הכהנים, ואיך עבר העם?`,a:[`הכהנים עמדו עם הארון <b>על היבשה, באמצע הירדן</b>, עד שכל העם עבר.`,`העם עבר <b>"נגד יריחו"</b>, מול העיר יריחו.`]},
+ {q:`מה קרה ליהושע ביום ההוא?`,a:[`<b>"ביום ההוא גדל ה' את יהושע בעיני כל ישראל"</b>.`,`העם כיבד את יהושע ופחד ממנו <b>כמו שכיבדו את משה</b>, כל ימי חייו.`]}]},
+{id:'c',t:`שתים עשרה האבנים`,r:`פרק ד`,c:'#8a5a2b',cards:[
+ {q:`מה עשו שנים עשר האנשים?`,a:[`נבחרו <b>שנים עשר אנשים, אחד מכל שבט</b>.`,`כל אחד הרים <b>אבן אחת על הכתף</b> מתוך הירדן, מהמקום שבו עמדו הכהנים.`,`הם הביאו את האבנים למקום שבו ישנו בלילה.`]},
+ {q:`למה לקחו את האבנים?`,a:[`<b>"כי ישאלון בניכם מחר לאמר: מה האבנים האלה לכם?"</b>`,`כשהילדים ישאלו על האבנים, נספר להם שמי הירדן נעצרו לפני ארון ברית ה'.`,`האבנים הן <b>זיכרון</b> לבני ישראל לעולם.`]},
+ {q:`איפה הקים יהושע אבנים?`,a:[`<b>12 אבנים בגלגל</b>: האבנים שהביאו מתוך הירדן.`,`ועוד <b>12 אבנים בתוך הירדן</b>, בדיוק במקום שבו עמדו רגלי הכהנים.`]},
+ {q:`מי עבר לפני כל העם, מוכנים למלחמה?`,a:[`<b>בני ראובן, בני גד וחצי שבט המנשה</b>.`,`בערך <b>ארבעים אלף</b> חיילים, כמו שהבטיחו למשה.`]},
+ {q:`מה קרה כשהכהנים יצאו מהירדן?`,a:[`ברגע שרגלי הכהנים יצאו אל היבשה, <b>מי הירדן חזרו למקומם</b>, וזרמו מלאים כמו קודם.`]},
+ {q:`מתי עברו את הירדן, ואיפה חנו?`,a:[`<b>בעשרה לחודש הראשון</b>, י' בניסן.`,`הם חנו <b>בגלגל</b>, בקצה המזרחי של יריחו.`]},
+ {q:`לאיזה נס דומה מעבר הירדן, ולמה ה' עשה אותו?`,a:[`הוא דומה ל<b>קריעת ים סוף</b>: "כאשר עשה ה' אלוהיכם לים סוף".`,`ה' עשה את הנס כדי ש<b>כל עמי הארץ ידעו שיד ה' חזקה</b>, וכדי שבני ישראל <b>יפחדו מה'</b> כל הימים.`]}]},
+{id:'d',t:`בגלגל: ברית מילה ופסח`,r:`פרק ה, פסוקים א-יב`,c:'#b3412b',cards:[
+ {q:`מה הרגישו מלכי כנען כששמעו על הנס?`,a:[`<b>"וימס לבבם"</b>: הם נבהלו מאוד.`,`"ולא היה בם עוד רוח": לא נשאר להם אומץ להילחם בבני ישראל.`]},
+ {q:`מה ציווה ה' את יהושע?`,a:[`לעשות <b>"חרבות צורים"</b>, סכינים מאבן חדה.`,`ולעשות <b>ברית מילה</b> לבני ישראל.`]},
+ {q:`למה היו צריכים לעשות ברית מילה?`,a:[`כל מי שיצא ממצרים כבר היה נימול.`,`אבל לילדים <b>שנולדו במדבר</b>, בארבעים השנים, לא עשו ברית מילה בדרך.`]},
+ {q:`למה נקרא המקום "גלגל"?`,a:[`ה' אמר: <b>"היום גלותי את חרפת מצרים מעליכם"</b>: היום הורדתי מכם את הבושה של מצרים.`,`מהמילה "גלותי" בא השם <b>גלגל</b>.`]},
+ {q:`איזה חג חגגו בגלגל?`,a:[`את <b>חג הפסח</b>, בארבעה עשר בחודש, בערב, בערבות יריחו.`]},
+ {q:`מה קרה למן?`,a:[`ממחרת הפסח אכלו מהתבואה של הארץ: <b>מצות וקלוי</b>.`,`ולמחרת <b>המן הפסיק לרדת</b>. מאז אכלו בני ישראל מהתבואה של ארץ כנען.`]}]},
+{id:'e',t:`שר צבא ה'`,r:`פרק ה, פסוקים יג-טו`,c:'#5b45b8',cards:[
+ {q:`את מי פגש יהושע ליד יריחו?`,a:[`<b>איש</b> שעמד מולו, <b>"וחרבו שלופה בידו"</b>: החרב שלו הייתה מחוץ לנדן, ביד.`]},
+ {q:`מה שאל יהושע, ומה ענה לו האיש?`,a:[`יהושע שאל: <b>"הלנו אתה אם לצרינו?"</b>: אתה איתנו, או עם האויבים שלנו?`,`האיש ענה: <b>"לא, כי אני שר צבא ה'"</b>. הוא היה מלאך, המפקד של הצבא של ה'.`]},
+ {q:`מה עשה יהושע, ומה אמר לו המלאך?`,a:[`יהושע <b>נפל על פניו והשתחווה</b>.`,`המלאך אמר לו: <b>"של נעלך מעל רגלך, כי המקום אשר אתה עומד עליו קודש הוא"</b>.`,`ויהושע חלץ את הנעליים, כמו שה' אמר למשה בסנה.`]}]}
+];
+const TT={},TC={};T.forEach(t=>{TT[t.id]=t.t;TC[t.id]=t.c});
+
+const M=[
+{tp:'a',q:`מאיפה יצאו בני ישראל לפני שהגיעו לירדן?`,o:[`מהשיטים`,`מגלגל`,`מיריחו`,`מהר סיני`],e:`"ויסעו מהשיטים ויבאו עד הירדן".`},
+{tp:'a',q:`מי הלך לפני העם?`,o:[`הכהנים עם ארון הברית`,`יהושע לבד`,`השוטרים`,`שבט יהודה`],e:`הכהנים נשאו את ארון הברית והלכו לפני העם.`},
+{tp:'a',q:`כמה רחוק מהארון היו צריכים ללכת?`,o:[`אלפיים אמה`,`מאה אמה`,`עשר אמות`,`צמוד לארון`],e:`"אך רחוק יהיה ביניכם וביניו כאלפים אמה".`},
+{tp:'a',q:`מה אמר יהושע לעם?`,o:[`"התקדשו, כי מחר יעשה ה' בקרבכם נפלאות"`,`"קומו ולכו מהר"`,`"שבו ונוחו"`,`"עשו לכם תיבה"`],e:``},
+{tp:'a',q:`מה הבטיח ה' ליהושע?`,o:[`"כאשר הייתי עם משה, אהיה עמך"`,`שהוא יהיה מלך`,`שלא יצטרך להילחם`,`שיחיה לעולם`],e:``},
+{tp:'a',q:`כמה אנשים בחרו, אחד מכל שבט?`,o:[`12`,`7`,`10`,`40`],e:`"איש אחד איש אחד לשבט".`},
+{tp:'b',q:`מה קרה כשרגלי הכהנים נגעו במי הירדן?`,o:[`המים נעצרו ועמדו כמו חומה`,`המים נהיו אדומים`,`הכהנים טבעו`,`ירד גשם`],e:`"ויעמדו המים הירדים מלמעלה, קמו נד אחד".`},
+{tp:'b',q:`באיזו עונה זה קרה?`,o:[`בימי הקציר, כשהירדן מלא`,`בחורף, כשהירדן קפוא`,`בקיץ, כשהירדן יבש`,`בסתיו`],e:`"והירדן מלא על כל גדותיו כל ימי קציר".`},
+{tp:'b',q:`איפה עמדו הכהנים בזמן שהעם עבר?`,o:[`ביבשה, באמצע הירדן`,`על ההר`,`מאחורי העם`,`ביריחו`],e:`"ויעמדו הכהנים... בחרבה בתוך הירדן".`},
+{tp:'b',q:`מול איזו עיר עבר העם?`,o:[`יריחו`,`ירושלים`,`חברון`,`שכם`],e:`"והעם עברו נגד יריחו".`},
+{tp:'b',q:`מה קרה ליהושע ביום ההוא?`,o:[`ה' גדל אותו בעיני כל ישראל`,`הוא נהיה חולה`,`הוא חזר למדבר`,`הוא נהיה כהן`],e:`העם פחד ממנו וכיבד אותו כמו את משה.`},
+{tp:'c',q:`כמה אבנים לקחו מתוך הירדן?`,o:[`12`,`10`,`7`,`40`],e:`"למספר שבטי בני ישראל".`},
+{tp:'c',q:`איך נשא כל איש את האבן שלו?`,o:[`על הכתף`,`בעגלה`,`על חמור`,`בשתי ידיים מעל הראש`],e:`"והרימו לכם איש אבן אחת על שכמו".`},
+{tp:'c',q:`למה לקחו את האבנים?`,o:[`כדי לזכור את הנס ולספר לילדים`,`כדי לבנות בית`,`כדי לזרוק על האויבים`,`כדי לבנות גשר`],e:`"כי ישאלון בניכם מחר: מה האבנים האלה לכם?"`},
+{tp:'c',q:`איפה הקים יהושע את 12 האבנים מהירדן?`,o:[`בגלגל`,`ביריחו`,`בהר סיני`,`בירושלים`],e:`ועוד 12 אבנים בתוך הירדן, במקום שעמדו הכהנים.`},
+{tp:'c',q:`אילו שבטים עברו ראשונים, מוכנים למלחמה?`,o:[`ראובן, גד וחצי שבט המנשה`,`יהודה ובנימין`,`לוי ושמעון`,`אפרים ומנשה`],e:`כמו שהבטיחו למשה.`},
+{tp:'c',q:`מה קרה כשהכהנים יצאו מהירדן?`,o:[`המים חזרו וזרמו כמו קודם`,`הירדן נשאר יבש לתמיד`,`המים עלו לשמיים`,`צמחו עצים`],e:`"וישבו מי הירדן למקומם".`},
+{tp:'c',q:`באיזה תאריך עברו את הירדן?`,o:[`י' בניסן`,`ט"ו בניסן`,`א' בתשרי`,`כ"ה בכסלו`],e:`"בעשור לחודש הראשון".`},
+{tp:'c',q:`לאיזה נס דומה מעבר הירדן?`,o:[`קריעת ים סוף`,`המבול`,`עשר המכות`,`הסנה הבוער`],e:`"כאשר עשה ה' אלוהיכם לים סוף".`},
+{tp:'d',q:`מה הרגישו מלכי כנען כששמעו על הנס?`,o:[`הם נבהלו מאוד, "וימס לבבם"`,`הם שמחו`,`הם באו לעזור`,`הם לא שמעו`],e:`לא נשאר להם אומץ להילחם.`},
+{tp:'d',q:`ממה עשה יהושע את הסכינים לברית המילה?`,o:[`מאבן חדה, "חרבות צורים"`,`מברזל`,`מעץ`,`מזהב`],e:``},
+{tp:'d',q:`למי עשו ברית מילה?`,o:[`למי שנולד במדבר`,`למי שיצא ממצרים`,`רק לכהנים`,`רק ליהושע`],e:`במדבר, בדרך, לא עשו להם ברית מילה.`},
+{tp:'d',q:`למה נקרא המקום "גלגל"?`,o:[`"היום גלותי את חרפת מצרים מעליכם"`,`כי היו שם הרבה גלגלים`,`כי האבנים התגלגלו`,`על שם מלך`],e:`ה' הוריד מהם את הבושה של מצרים.`},
+{tp:'d',q:`איזה חג חגגו בגלגל?`,o:[`פסח`,`סוכות`,`שבועות`,`חנוכה`],e:`בארבעה עשר בחודש, בערב.`},
+{tp:'d',q:`מתי הפסיק המן לרדת?`,o:[`אחרי שאכלו מהתבואה של הארץ`,`כשיצאו ממצרים`,`כשעברו את הירדן`,`הוא לא הפסיק`],e:`ממחרת הפסח אכלו מצות וקלוי, ולמחרת המן הפסיק.`},
+{tp:'e',q:`מה היה ביד של האיש שפגש יהושע?`,o:[`חרב שלופה`,`ספר תורה`,`שופר`,`מקל`],e:`"וחרבו שלופה בידו".`},
+{tp:'e',q:`מה שאל יהושע את האיש?`,o:[`"הלנו אתה אם לצרינו?"`,`"מה שמך?"`,`"מאיפה באת?"`,`"מתי נכבוש את יריחו?"`],e:`אתה איתנו, או עם האויבים שלנו?`},
+{tp:'e',q:`מי היה האיש?`,o:[`שר צבא ה', מלאך`,`מלך יריחו`,`מרגל`,`משה`],e:`"לא, כי אני שר צבא ה'".`},
+{tp:'e',q:`מה ציווה המלאך את יהושע?`,o:[`לחלוץ את הנעליים`,`להרים את החרב`,`לתקוע בשופר`,`ללכת הביתה`],e:`"של נעלך מעל רגלך, כי המקום אשר אתה עומד עליו קודש הוא".`}
+];
+const F=[
+[`בני ישראל עברו את הירדן מיד כשהגיעו אליו`,0,'a',`הם חיכו שם שלושה ימים.`],[`העם היה צריך ללכת צמוד לארון הברית`,0,'a',`היה צריך לשמור מרחק של אלפיים אמה.`],[`יהושע אמר לעם: "התקדשו"`,1,'a'],[`ה' אמר ליהושע שיהיה איתו כמו שהיה עם משה`,1,'a'],
+[`המים בירדן נעצרו כשרגלי הכהנים נגעו בהם`,1,'b'],[`הנס קרה כשהירדן היה כמעט ריק ממים`,0,'b',`הירדן היה מלא, בימי הקציר.`],[`הכהנים עמדו עם הארון באמצע הירדן עד שכל העם עבר`,1,'b'],
+[`לקחו 12 אבנים, אבן אחת לכל שבט`,1,'c'],[`את האבנים העבירו בעגלות`,0,'c',`כל איש נשא אבן על הכתף.`],[`האבנים נועדו לזיכרון, כדי לספר לילדים על הנס`,1,'c'],[`יהושע הקים אבנים גם בתוך הירדן`,1,'c'],[`בני ראובן וגד נשארו מאחור ולא עברו`,0,'c',`הם עברו ראשונים, מוכנים למלחמה.`],[`כשהכהנים יצאו מהירדן, המים חזרו למקומם`,1,'c'],[`בני ישראל חנו ביריחו`,0,'c',`הם חנו בגלגל, בקצה המזרחי של יריחו.`],
+[`מלכי כנען שמחו כששמעו על הנס`,0,'d',`הם נבהלו מאוד, "וימס לבבם".`],[`בגלגל חגגו בני ישראל את חג הפסח`,1,'d'],[`המן המשיך לרדת גם בארץ ישראל`,0,'d',`המן הפסיק לרדת אחרי שאכלו מהתבואה של הארץ.`],
+[`האיש שפגש יהושע אמר שהוא שר צבא ה'`,1,'e'],[`יהושע ברח מהאיש`,0,'e',`יהושע הלך אליו, ואחר כך נפל על פניו והשתחווה.`],[`המלאך אמר ליהושע לחלוץ את הנעליים`,1,'e']
+];
+const P=[[`השיטים`,`המקום שממנו יצאו`],[`אלפיים אמה`,`המרחק מהארון`],[`"התקדשו"`,`תתכוננו לנס של מחר`],[`"נד אחד"`,`המים עמדו כמו חומה`],[`ימי הקציר`,`הירדן מלא מים`],[`12 אנשים`,`אחד מכל שבט`],[`האבנים`,`זיכרון לנס`],[`ראובן, גד וחצי המנשה`,`עברו ראשונים למלחמה`],[`י' בניסן`,`היום שעברו את הירדן`],[`גלגל`,`המקום שבו חנו`],[`"וימס לבבם"`,`מלכי כנען נבהלו`],[`"חרבות צורים"`,`סכינים מאבן`],[`"גלותי את חרפת מצרים"`,`למה קוראים לזה גלגל`],[`מצות וקלוי`,`התבואה של הארץ`],[`המן`,`הפסיק לרדת`],[`"הלנו אתה אם לצרינו?"`,`השאלה של יהושע`],[`שר צבא ה'`,`מלאך`],[`"של נעלך"`,`לחלוץ נעליים`]];
+const O=[
+{t:`מה קרה קודם? סדרו את הסיפור`,i:[`העם מגיע לירדן`,`הכהנים נכנסים למים`,`המים נעצרים`,`העם עובר ביבשה`,`הכהנים יוצאים והמים חוזרים`]},
+{t:`הסיפור של האבנים, לפי הסדר`,i:[`בוחרים איש אחד מכל שבט`,`כל אחד מרים אבן על הכתף`,`מביאים את האבנים לגלגל`,`הילדים שואלים: מה האבנים האלה?`]},
+{t:`מה קרה בגלגל, לפי הסדר`,i:[`ברית מילה`,`חג הפסח`,`אוכלים מצות וקלוי`,`המן מפסיק לרדת`]}
+];
+
+/* ---------- helpers ---------- */
+const shuffle=a=>{const b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const pick=(a,n)=>shuffle(a).slice(0,n);
+const one=a=>a[Math.floor(Math.random()*a.length)];
+const strip=h=>h.replace(/<[^>]+>/g,'');
+const PRAISE=[`נכון!`,`מצוין!`,`כל הכבוד!`,`בדיוק!`,`יפה מאוד!`];
+const MI=()=>M.map((x,i)=>Object.assign({},x,{k:'mc',id:'m'+i}));
+const FI=()=>F.map((x,i)=>({k:'tf',id:'t'+i,s:x[0],v:x[1],tp:x[2],e:x[3]||''}));
+const allCards=tp=>T.flatMap(t=>(!tp||t.id==tp)?t.cards.map((c,i)=>Object.assign({},c,{k:'open',tp:t.id,id:`c-${t.id}-${i}`})):[]);
+const pairItem=i=>({k:'mc',id:'p'+i,q:`${P[i][0]}: מה מתאים?`,o:[P[i][1],...pick(P.filter((_,j)=>j!=i),3).map(p=>p[1])],e:''});
+function byId(id){
+ if(id[0]=='m')return MI()[+id.slice(1)];
+ if(id[0]=='t')return FI()[+id.slice(1)];
+ if(id[0]=='p')return P[+id.slice(1)]?pairItem(+id.slice(1)):null;
+ if(id[0]=='c'){const[,tp,i]=id.split('-');return allCards(tp)[+i]||null}
+ return null}
+const addMist=id=>{if(!S.mist.includes(id)){S.mist.push(id);save()}};
+const rmMist=id=>{S.mist=S.mist.filter(x=>x!=id);save()};
+const addPts=n=>{S.pts+=n;save();const e=$('.pts b');if(e)e.textContent=S.pts};
+const best=(k,v)=>{if(!(S.best[k]>=v)){S.best[k]=v;save()}};
+const msg=r=>r>=1?`מושלם! את יודעת את זה מצוין.`:r>=.8?`מצוין! עוד קצת ואת שם.`:r>=.5?`יפה. כדאי לעבור על הטעויות ולנסות שוב.`:`כדאי לחזור לשלב הלימוד, ואז לנסות שוב.`;
+let ac;
+function beep(ok){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();const t=ac.currentTime;(ok?[660,990]:[240]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.type=ok?'sine':'triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,t+i*.09);g.gain.exponentialRampToValueAtTime(.12,t+i*.09+.02);g.gain.exponentialRampToValueAtTime(.0001,t+i*.09+.3);o.connect(g).connect(ac.destination);o.start(t+i*.09);o.stop(t+i*.09+.32)})}catch(e){}}
+function toast(m){const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),3200)}
+function say(txt){try{const s=window.speechSynthesis;if(!s)return toast('בדפדפן הזה אין הקראה');s.cancel();const u=new SpeechSynthesisUtterance(strip(txt).replace(/ה'/g,'השם'));u.lang='he-IL';u.rate=.92;const vs=s.getVoices();const v=vs.find(x=>/^(he|iw)/i.test(x.lang));if(v)u.voice=v;else if(vs.length)toast('אין במכשיר הזה קול בעברית, ייתכן שההקראה לא תעבוד');s.speak(u)}catch(e){toast('ההקראה לא עבדה')}}
+const stopAll=()=>{if(tick){clearInterval(tick);tick=0}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}};
+
+const IC={
+star:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>`,
+back:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>`,
+check:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`,
+spk:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>`};
+const gi=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+
+function scene(){
+ const person=(x,y,s,c)=>`<g><rect x="${x-4*s}" y="${y-14*s}" width="${8*s}" height="${14*s}" rx="${3*s}" fill="${c}"/><circle cx="${x}" cy="${y-17*s}" r="${3.4*s}" fill="#e2ad7e"/></g>`;
+ const kohen=x=>`<g><rect x="${x-9}" y="212" width="18" height="40" rx="7" fill="#fbfaf4"/><rect x="${x-9}" y="228" width="18" height="4" fill="#3d6fd1"/><circle cx="${x}" cy="205" r="7.5" fill="#e2ad7e"/><path d="M${x-8} 202a8 6 0 0 1 16 0z" fill="#fbfaf4"/></g>`;
+ const rows=[[4,268],[3,252],[3,237],[2,222]];let stones='';const sx=566;
+ rows.forEach(([n,y],r)=>{for(let i=0;i<n;i++){const x=sx+(i-(n-1)/2)*25;stones+=`<ellipse cx="${x}" cy="${y}" rx="13" ry="9" fill="${(i+r)%2?'#9a9a94':'#b3b2aa'}"/><ellipse cx="${x-3}" cy="${y-3}" rx="6" ry="3" fill="#d8d7cf"/>`}});
+ const ppl=[[318,'#c0392b'],[338,'#2e86c1'],[470,'#8e44ad'],[488,"#d68910"],[504,"#16a085"]].map(([x,c],i)=>person(x,296-(i%2)*3,1,c)).join('');
+ return `<svg class="scene" viewBox="0 0 800 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa3ee"/><stop offset="1" stop-color="#d6ebff"/></linearGradient>
+<linearGradient id="wt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f6fc4"/><stop offset="1" stop-color="#6fb8f5"/></linearGradient></defs>
+<rect width="800" height="320" fill="url(#sk)"/>
+<circle cx="110" cy="62" r="28" fill="#fff4c8"/><circle cx="110" cy="62" r="42" fill="#fff4c8" opacity=".25"/>
+<path d="M0 180C90 150 170 165 260 150S430 140 520 152S700 130 800 150V320H0Z" fill="#e5d3ad"/>
+<g fill="#c9a26a"><rect x="566" y="130" width="90" height="24"/><rect x="560" y="120" width="15" height="34"/><rect x="603" y="116" width="15" height="38"/><rect x="645" y="122" width="15" height="32"/></g>
+<path d="M0 205C70 196 150 210 230 214L232 320H0Z" fill="#cfae74"/>
+<path d="M522 220C620 200 720 206 800 196V320H518Z" fill="#cfae74"/>
+<path d="M232 236C330 246 440 246 520 238V320H232Z" fill="#a98556"/>
+<g fill="#93724a"><ellipse cx="300" cy="262" rx="7" ry="3"/><ellipse cx="380" cy="282" rx="9" ry="3"/><ellipse cx="455" cy="266" rx="6" ry="2.5"/><ellipse cx="520" cy="285" rx="8" ry="3"/></g>
+<path d="M196 320V96C206 88 216 104 226 96S246 88 256 98S272 104 278 96V320Z" fill="url(#wt)"/>
+<path d="M210 120V300M232 110V300M254 116V300" stroke="#ffffff" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/>
+<path d="M196 96C206 88 216 104 226 96S246 88 256 98S272 104 278 96" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+${kohen(372)}${kohen(428)}
+<g><rect x="381" y="208" width="38" height="22" rx="2" fill="#e3b33b"/><rect x="379" y="204" width="42" height="6" rx="2" fill="#c8961f"/><path d="M386 204q6-12 12-2M414 204q-6-12-12-2" stroke="#e9c35c" stroke-width="3" fill="none"/><rect x="352" y="222" width="96" height="5" rx="2.5" fill="#7a5528"/></g>
+${ppl}
+${stones}
+<path d="M0 300C200 288 480 312 800 296V320H0Z" fill="#bf9a60"/>
+</svg>`}
+
+/* ---------- views ---------- */
+const GAMES=[
+{id:'cards',t:`כרטיסיות`,d:`שאלה מצד אחד, תשובה מהצד השני`,c:'#1d5fd1',i:`<rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12"/>`,f:()=>gCards()},
+{id:'quiz',t:`חידון`,d:`עשר שאלות, ארבע תשובות`,c:'#9b2257',i:`<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/>`,f:()=>gQuiz(),b:v=>`השיא: ${v}%`},
+{id:'tf',t:`נכון או לא נכון`,d:`כמה תספיקי בדקה אחת?`,c:'#c26a12',i:`<path d="M3 12l4 4 6-8"/><path d="M15 9l6 6M21 9l-6 6"/>`,f:()=>gTF(),b:v=>`השיא: ${v}`},
+{id:'match',t:`זוגות`,d:`מחברים מושג להסבר שלו`,c:'#0e7c70',i:`<circle cx="6" cy="7" r="3"/><circle cx="18" cy="17" r="3"/><path d="M8.5 9l7 6"/>`,f:()=>gMatch(),b:v=>`השיא: ${v}%`},
+{id:'order',t:`מה בא קודם?`,d:`מסדרים שלבים, מחנות וברכות`,c:'#6b3aa0',i:`<path d="M4 6h16M4 12h11M4 18h6"/>`,f:()=>gOrder(),b:v=>`השיא: ${v} מתוך ${O.length}`},
+{id:'bk',t:`פסוקים בעל פה`,d:`משלימים מילה אחרי מילה`,c:'#b3412b',i:`<path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h4"/>`,f:()=>gBK(0),b:v=>`הגעת לשלב ${v}`}];
+
+function home(){
+ stopAll();
+ const n=T.filter(t=>S.done[t.id]).length;
+ const nm=S.mist.length;
+ app.innerHTML=`<header class="hero"><div class="hin"><a class="up" href="../">${IC.back}כל המבחנים של נטע</a><p class="hi">היי נטע,</p><h1>ספר יהושע</h1><p class="sub">פרקים ג עד ה. קודם לומדים את חמשת הנושאים, אחר כך משחקים, ובסוף מבחן לדוגמה.</p>
+<div class="prog"><div class="bar"><i style="width:${n/T.length*100}%"></i></div><span>${n} מתוך ${T.length} נושאים נלמדו</span><span class="pts">${IC.star}<b>${S.pts}</b></span></div></div>${scene()}</header>
+<section class="band"><div><h2 class="sec">לומדים</h2><p class="lead">כל נושא הוא כמה שאלות על הפרק, עם התשובות. בסוף כל נושא יש בדיקה קצרה.</p>
+<div class="tiles">${T.map((t,i)=>`<button class="tile" data-t="${i}" style="--c:${t.c}"><span class="let">${'אבגדהו'[i]}</span><span class="tt"><b>${t.t}</b><small>${t.r}, ${t.cards.length} שאלות</small></span>${S.done[t.id]?`<span class="ok" title="נלמד">${IC.check}</span>`:''}</button>`).join('')}</div></div></section>
+<section class="band alt"><div><h2 class="sec">משחקי חזרה</h2><p class="lead">כל תשובה נכונה מוסיפה כוכבים. מה שטועים בו נשמר לחזרה.</p>
+<div class="games">${GAMES.map(g=>`<button class="gm" data-g="${g.id}" style="--c:${g.c}">${gi(g.i)}<b>${g.t}</b><small>${g.d}</small>${g.b&&S.best[g.id]!=null?`<em>${g.b(S.best[g.id])}</em>`:''}</button>`).join('')}</div></div></section>
+<section class="band"><div><h2 class="sec">לקראת המבחן</h2><p class="lead">מבחן לדוגמה מכל הפרשה, וחזרה על כל מה שעוד לא יושב טוב.</p>
+<div class="games wide2"><button class="gm" data-g="exam" style="--c:#24304a">${gi(`<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8.5 12.5l2.5 2.5L16 10"/>`)}<b>מבחן לדוגמה</b><small>6 שאלות בחירה ו-4 שאלות פתוחות, עם ציון</small>${S.best.exam!=null?`<em>הציון הכי גבוה: ${S.best.exam}</em>`:''}</button>
+<button class="gm" data-g="rev" style="--c:#c0262d">${gi(`<path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/>`)}<b>חזרה על הטעויות</b><small>${nm?`מחכות לך ${nm} שאלות שטעית בהן`:`אין כרגע טעויות. כל טעות במשחק תגיע לכאן`}</small></button></div></div></section>`;
+ app.querySelectorAll('.tile').forEach(b=>b.onclick=()=>learn(+b.dataset.t,0));
+ app.querySelectorAll('.gm').forEach(b=>b.onclick=()=>{const id=b.dataset.g;const fn=id=='exam'?gExam:id=='rev'?gRev:GAMES.find(g=>g.id==id).f;gate(fn)});
+ scrollTo(0,0);
+}
+function gate(fn){
+ const n=T.filter(t=>S.done[t.id]).length;
+ if(n>=T.length||warned)return fn();
+ const d=document.createElement('div');d.className='modal';
+ d.innerHTML=`<div role="dialog" aria-modal="true"><h2>רגע, עוד לא סיימת ללמוד</h2><p>למדת ${n} מתוך ${T.length} נושאים. המשחקים עובדים הכי טוב אחרי הלימוד.</p><div class="nav"><button class="btn" id="ml">ללמוד קודם</button><button class="btn ghost" id="mg">לשחק בכל זאת</button></div></div>`;
+ document.body.appendChild(d);
+ d.querySelector('#ml').onclick=()=>{d.remove();learn(T.findIndex(t=>!S.done[t.id]),0)};
+ d.querySelector('#mg').onclick=()=>{d.remove();warned=true;fn()};
+ d.onclick=e=>{if(e.target==d)d.remove()};
+ d.querySelector('#ml').focus();
+}
+function shell(title,sub){
+ stopAll();
+ app.innerHTML=`<div class="top"><button class="back" id="bk">${IC.back}בית</button><div><h1>${title}</h1>${sub?`<p>${sub}</p>`:''}</div><span class="pts">${IC.star}<b>${S.pts}</b></span></div><main class="wrap" id="m"></main>`;
+ $('#bk').onclick=home;scrollTo(0,0);return $('#m');
+}
+const body=c=>`${c.v?`<div class="verse">${V.map(x=>`<p>${x}</p>`).join('')}</div>`:`<ul class="ans ${c.n?'num':''}">${c.a.map(x=>`<li>${x}</li>`).join('')}</ul>`}`;
+const speech=c=>c.q+'. '+c.a.join('. ');
+
+function learn(ti,i){
+ const t=T[ti],c=t.cards[i],last=i==t.cards.length-1;
+ const m=shell(t.t,t.r);
+ m.innerHTML=`<div class="steps">${t.cards.map((_,k)=>`<i class="${k<i?'d':k==i?'c':''}"></i>`).join('')}</div>
+<article class="card" style="--c:${t.c}"><div class="qh"><small>שאלה ${i+1} מתוך ${t.cards.length}</small><h2>${c.q}</h2></div><div class="cb">${body(c)}<button class="say" id="say">${IC.spk}תקריא לי</button></div></article>
+<div class="nav"><button class="btn ghost" id="pv" ${i?'':'disabled'}>הקודם</button><button class="btn" id="nx">${last?'לבדיקה קצרה':'הבא'}</button></div>`;
+ $('#say').onclick=()=>say(speech(c));
+ $('#pv').onclick=()=>learn(ti,i-1);
+ $('#nx').onclick=()=>last?check(ti):learn(ti,i+1);
+}
+function check(ti){
+ const t=T[ti];const m=shell(t.t,'בדיקה קצרה');
+ runSeq(m,pick(MI().filter(x=>x.tp==t.id),3),(s,n)=>{
+  S.done[t.id]=1;save();
+  const nx=T.findIndex(x=>!S.done[x.id]);
+  finish(m,{h:`סיימת: ${t.t}`,p:`ענית נכון על ${s} מתוך ${n}.${s<n?' מה שטעית בו מחכה לך בחזרה על הטעויות.':''}`,again:()=>learn(ti,0),againL:'ללמוד שוב',next:nx>=0?{l:'לנושא הבא',f:()=>learn(nx,0)}:{l:'סיימתי ללמוד, למשחקים',f:home}})});
+}
+
+/* generic question */
+function ask(el,it,cb,rev){
+ const c=TC[it.tp]||'#1d5fd1';
+ const head=`<div class="qh">${it.tp?`<small>${TT[it.tp]}</small>`:''}<h2>${it.k=='tf'?it.s:it.q}</h2></div>`;
+ const res=(s,ex)=>{const ok=s===1;beep(ok);if(s<1)addMist(it.id);else if(rev)rmMist(it.id);if(s>0)addPts(ok?10:5);
+  const fb=el.querySelector('#fb');fb.innerHTML=`<div class="fb ${ok?'r':'w'}"><strong>${ok?one(PRAISE):'לא בדיוק'}</strong>${ex||''}</div><button class="btn wide" id="nx">הבא</button>`;
+  const b=fb.querySelector('#nx');b.focus();b.onclick=()=>cb(s)};
+ if(it.k=='mc'){
+  const op=shuffle(it.o.map((x,j)=>({x,j})));
+  el.innerHTML=`<div class="card" style="--c:${c}">${head}<div class="cb"><div class="opts">${op.map(o=>`<button class="opt" data-j="${o.j}">${o.x}</button>`).join('')}</div><div id="fb"></div></div></div>`;
+  let d=0;el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(d)return;d=1;const ok=b.dataset.j=='0';b.classList.add(ok?'r':'w');if(!ok)el.querySelector('.opt[data-j="0"]').classList.add('r');el.querySelectorAll('.opt').forEach(x=>x.disabled=true);res(ok?1:0,it.e)});
+ }else if(it.k=='tf'){
+  el.innerHTML=`<div class="card" style="--c:${c}">${head}<div class="cb"><div class="big2"><button class="btn good" data-v="1">נכון</button><button class="btn bad" data-v="0">לא נכון</button></div><div id="fb"></div></div></div>`;
+  let d=0;el.querySelectorAll('.big2 .btn').forEach(b=>b.onclick=()=>{if(d)return;d=1;el.querySelectorAll('.big2 .btn').forEach(x=>{x.disabled=x!=b});const ok=+b.dataset.v==it.v;res(ok?1:0,`התשובה: ${it.v?'נכון':'לא נכון'}. ${it.e}`)});
+ }else{
+  el.innerHTML=`<div class="card" style="--c:${c}">${head}<div class="cb" id="ob"><p>חשבו על התשובה, כתבו אותה על דף או אמרו אותה בקול. אחר כך בודקים.</p><button class="btn wide" id="sh">הצג תשובה</button></div></div>`;
+  el.querySelector('#sh').onclick=()=>{
+   const ob=el.querySelector('#ob');
+   ob.innerHTML=`${body(it)}<p style="margin-top:20px;font-weight:700">כמה ידעת?</p><div class="nav">${rev?`<button class="btn bad" data-s="0">עוד לא</button><button class="btn good" data-s="1">ידעתי</button>`:`<button class="btn bad" data-s="0">לא ידעתי</button><button class="btn ghost" data-s="0.5">חלק</button><button class="btn good" data-s="1">הכול</button>`}</div>`;
+   ob.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const s=+b.dataset.s;beep(s==1);if(s<1)addMist(it.id);else if(rev)rmMist(it.id);if(s>0)addPts(s==1?10:5);cb(s)});
+  };
+ }
+}
+function runSeq(m,items,end,rev){
+ let k=0,sc=0;
+ const step=()=>{if(k>=items.length)return end(sc,items.length);
+  m.innerHTML=`<div class="count"><span>שאלה ${k+1} מתוך ${items.length}</span><div class="bar"><i style="width:${k/items.length*100}%"></i></div></div><div id="q"></div>`;
+  ask(m.querySelector('#q'),items[k],s=>{sc+=s;k++;step();scrollTo(0,0)},rev)};
+ step();
+}
+function finish(m,o){
+ m.innerHTML=`<div class="done"><div class="medal">${IC.star}</div><h2>${o.h}</h2><p>${o.p||''}</p>${o.list||''}<div class="nav">${o.again?`<button class="btn ghost" id="ag">${o.againL||'עוד פעם'}</button>`:''}${o.next?`<button class="btn" id="nx">${o.next.l}</button>`:`<button class="btn" id="hm">לעמוד הבית</button>`}</div></div>`;
+ if(o.again)$('#ag').onclick=o.again;
+ if(o.next)$('#nx').onclick=o.next.f;else $('#hm').onclick=home;
+ scrollTo(0,0);
+}
+function chooseTopic(m,cb){
+ m.innerHTML=`<h2 class="pick">על מה מתרגלים?</h2><div class="tiles"><button class="tile" data-i="" style="--c:#24304a"><span class="let">כל</span><span class="tt"><b>כל הפרקים</b><small>שאלות מכל הנושאים</small></span></button>${T.map((t,i)=>`<button class="tile" data-i="${t.id}" style="--c:${t.c}"><span class="let">${'אבגדהו'[i]}</span><span class="tt"><b>${t.t}</b><small>${t.r}</small></span></button>`).join('')}</div>`;
+ m.querySelectorAll('.tile').forEach(b=>b.onclick=()=>cb(b.dataset.i||null));
+}
+
+/* ---------- games ---------- */
+function gCards(){
+ const m=shell('כרטיסיות','קוראים שאלה, עונים בראש, הופכים ובודקים');
+ chooseTopic(m,tp=>{
+  let deck=shuffle(allCards(tp));const total=deck.length;let first=0;const seen=new Set();
+  const step=()=>{
+   if(!deck.length)return finish(m,{h:`עברת על כל ${total} הכרטיסים`,p:`${first} מהם ידעת כבר בפעם הראשונה.`,again:gCards});
+   const c=deck[0];let open=false;
+   m.innerHTML=`<div class="count"><span>נשארו <b>${deck.length}</b> כרטיסים</span></div><div class="card flipc" id="fc" style="--c:${TC[c.tp]}" tabindex="0" role="button"><div class="qh"><small>${TT[c.tp]}</small><h2>${c.q}</h2><span class="hint">לחצו על הכרטיס כדי להפוך</span></div></div><div class="nav" id="rt" hidden><button class="btn bad" id="no">עוד לא</button><button class="btn good" id="yes">ידעתי</button></div>`;
+   const fc=$('#fc');
+   const flip=()=>{fc.classList.remove('turn');void fc.offsetWidth;fc.classList.add('turn');setTimeout(()=>{open=!open;fc.innerHTML=open?`<div class="cb">${body(c)}</div>`:`<div class="qh"><small>${TT[c.tp]}</small><h2>${c.q}</h2><span class="hint">לחצו על הכרטיס כדי להפוך</span></div>`;$('#rt').hidden=false},170)};
+   fc.onclick=flip;fc.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();flip()}};
+   $('#yes').onclick=()=>{beep(1);if(!seen.has(c.id)){first++;addPts(5)}else rmMist(c.id);deck.shift();step()};
+   $('#no').onclick=()=>{seen.add(c.id);addMist(c.id);deck.push(deck.shift());step()};
+  };step();
+ });
+}
+function gQuiz(){
+ const m=shell('חידון','ארבע תשובות, רק אחת נכונה');
+ chooseTopic(m,tp=>{
+  const pool=MI().filter(x=>!tp||x.tp==tp);
+  runSeq(m,pick(pool,Math.min(10,pool.length)),(s,n)=>{best('quiz',Math.round(s/n*100));finish(m,{h:`${s} מתוך ${n}`,p:msg(s/n),again:gQuiz})});
+ });
+}
+function gTF(){
+ const m=shell('נכון או לא נכון','כמה תספיקו בדקה אחת?');
+ m.innerHTML=`<div class="card" style="--c:#c26a12"><div class="qh"><h2>יש לך דקה אחת. כל תשובה נכונה שווה נקודה.</h2></div><div class="cb"><p>${S.best.tf!=null?`השיא שלך: ${S.best.tf} נקודות. אפשר לשבור אותו?`:'עוד אין שיא. זה הזמן לקבוע אחד.'}</p><button class="btn wide" id="go">מתחילים</button></div></div>`;
+ $('#go').onclick=()=>{
+  let left=60,sc=0,k=0,q=shuffle(FI());const wrong=[];
+  m.innerHTML=`<div class="count"><b id="tm">60</b><div class="bar"><i id="tb" style="width:100%"></i></div><span class="pts">${IC.star}<span id="sc">0</span></span></div><div class="card tfc" id="cd"><div class="qh" id="qh" style="--c:#c26a12"><h2 id="st"></h2></div></div><div class="big2"><button class="btn good" id="y">נכון</button><button class="btn bad" id="n">לא נכון</button></div>`;
+  const show=()=>{if(k>=q.length){q=shuffle(FI());k=0}$('#st').textContent=q[k].s;$('#qh').style.setProperty('--c',TC[q[k].tp])};
+  const ans=v=>{if(!tick)return;const it=q[k];const ok=v==it.v;beep(ok);if(ok){sc++;addPts(3)}else{if(!wrong.includes(it))wrong.push(it);addMist(it.id)}$('#sc').textContent=sc;const cd=$('#cd');cd.classList.remove('fr','fw');void cd.offsetWidth;cd.classList.add(ok?'fr':'fw');k++;show()};
+  $('#y').onclick=()=>ans(1);$('#n').onclick=()=>ans(0);show();
+  tick=setInterval(()=>{left--;const tm=$('#tm');if(!tm){stopAll();return}tm.textContent=left;$('#tb').style.width=left/60*100+'%';
+   if(left<=0){stopAll();best('tf',sc);finish(m,{h:`${sc} נקודות`,p:wrong.length?'כאן טעית. כדאי לקרוא שוב:':'בלי אף טעות!',list:wrong.length?`<ul>${wrong.map(w=>`<li>${w.s}<small>התשובה: ${w.v?'נכון':'לא נכון'}. ${w.e}</small></li>`).join('')}</ul>`:'',again:gTF})}},1000);
+ };
+}
+function gMatch(){
+ const m=shell('זוגות','בוחרים מושג, ואז את ההסבר שלו');
+ const all=shuffle(P.map((p,i)=>({a:p[0],b:p[1],id:'p'+i})));const R=3;let r=0,first=0,tot=0;
+ const round=()=>{
+  if(r>=R){const pc=Math.round(first/tot*100);best('match',pc);return finish(m,{h:`${first} מתוך ${tot} בניסיון הראשון`,p:msg(first/tot),again:gMatch})}
+  const set=all.slice(r*5,r*5+5);tot+=set.length;let sel=null,left=set.length;const missed=new Set();
+  m.innerHTML=`<div class="count"><span>סבב ${r+1} מתוך ${R}</span><div class="bar"><i style="width:${r/R*100}%"></i></div></div><div class="mt"><div class="col">${shuffle(set).map(x=>`<button class="mi a" data-id="${x.id}">${x.a}</button>`).join('')}</div><div class="col">${shuffle(set).map(x=>`<button class="mi b" data-id="${x.id}">${x.b}</button>`).join('')}</div></div>`;
+  m.querySelectorAll('.mi.a').forEach(b=>b.onclick=()=>{m.querySelectorAll('.mi.a').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=b});
+  m.querySelectorAll('.mi.b').forEach(b=>b.onclick=()=>{
+   if(!sel){b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');return toast('קודם בוחרים מושג מהטור הימני')}
+   const id=sel.dataset.id;
+   if(b.dataset.id==id){beep(1);[sel,b].forEach(x=>{x.classList.remove('sel');x.classList.add('done');x.disabled=true});if(!missed.has(id)){first++;addPts(5)}sel=null;if(--left==0){r++;setTimeout(round,650)}}
+   else{beep(0);missed.add(id);addMist(id);[sel,b].forEach(x=>{x.classList.remove('shake');void x.offsetWidth;x.classList.add('shake')})}});
+ };round();
+}
+function gOrder(){
+ const m=shell('מה בא קודם?','לוחצים על הפריטים לפי הסדר');let p=0,good=0;
+ const puz=()=>{
+  if(p>=O.length){best('order',good);return finish(m,{h:`${good} מתוך ${O.length} בניסיון הראשון`,p:msg(good/O.length),again:gOrder})}
+  const o=O[p];const placed=[];let tries=0,lock=false;const pool=shuffle(o.i.map((x,j)=>({x,j})));
+  const draw=chk=>{
+   m.innerHTML=`<div class="count"><span>${p+1} מתוך ${O.length}</span><div class="bar"><i style="width:${p/O.length*100}%"></i></div></div><div class="card" style="--c:#6b3aa0"><div class="qh"><h2>${o.t}</h2></div><div class="cb"><div class="slots">${o.i.map((_,k)=>{const it=placed[k];const cl=chk&&it?(it.j==k?'r':'w'):'';return `<button class="slot ${cl}" data-k="${k}" ${it&&!lock?'':'disabled'}><b>${k+1}</b><span>${it?it.x:''}</span></button>`}).join('')}</div><div class="pool">${pool.filter(x=>!placed.includes(x)).map(x=>`<button class="pc" data-j="${x.j}">${x.x}</button>`).join('')}</div><div id="ob"></div></div></div>`;
+   m.querySelectorAll('.pc').forEach(b=>b.onclick=()=>{placed.push(pool.find(x=>x.j==+b.dataset.j));draw()});
+   m.querySelectorAll('.slot').forEach(b=>b.onclick=()=>{placed.splice(+b.dataset.k,1);draw()});
+   if(placed.length==o.i.length&&!chk){$('#ob').innerHTML=`<button class="btn wide" id="ck">בדיקה</button>`;
+    $('#ck').onclick=()=>{const ok=placed.every((x,k)=>x.j==k);beep(ok);
+     if(ok){if(!tries)good++;addPts(10);lock=true;draw(true);$('#ob').innerHTML=`<div class="fb r"><strong>${one(PRAISE)}</strong></div><button class="btn wide" id="nx">הבא</button>`;$('#nx').onclick=()=>{p++;puz()}}
+     else{tries++;draw(true);$('#ob').innerHTML=`<div class="fb w"><strong>לא בדיוק</strong>מה שמסומן באדום לא במקום. לוחצים עליו כדי להחזיר אותו, ומנסים שוב.</div>`}}}
+  };draw();
+ };puz();
+}
+function gBK(lv){
+ const m=shell('פסוקים בעל פה',VREF);
+ const W=V.map(v=>v.split(' '));const flat=W.flat();
+ const rule=[k=>k%3==1,k=>k%2==0,()=>true][lv];
+ const blanks=flat.map((_,k)=>k).filter(rule);let cur=0;
+ const bank=shuffle(blanks.map(k=>({w:flat[k],used:0})));
+ const draw=()=>{
+  let g=0;
+  m.innerHTML=`<div class="lv">${[0,1,2].map(i=>`<button class="chip ${i==lv?'on':''}" data-l="${i}">שלב ${i+1}</button>`).join('')}</div><div class="card" style="--c:#b3412b"><div class="qh"><h2>${cur>=blanks.length?'הפסוקים שלמים!':'בוחרים את המילה שחסרה במקום המסומן'}</h2></div><div class="cb"><div class="bk">${W.map(line=>`<div>${line.map(w=>{const k=g++;const b=blanks.indexOf(k);if(b<0)return `<span>${w}</span>`;if(b<cur)return `<span class="nw">${w}</span>`;return `<span class="h ${b==cur?'cur':''}">&nbsp;</span>`}).join(' ')}</div>`).join('')}</div><div class="bank">${bank.map((x,k)=>x.used?'':`<button class="wb" data-k="${k}">${x.w}</button>`).join('')}</div><div id="ob"></div><button class="say" id="say">${IC.spk}תקריא לי את הפסוקים</button></div></div>`;
+  m.querySelectorAll('.chip').forEach(b=>b.onclick=()=>gBK(+b.dataset.l));
+  $('#say').onclick=()=>say(V.join('. '));
+  m.querySelectorAll('.wb').forEach(b=>b.onclick=()=>{const x=bank[+b.dataset.k];
+   if(x.w==flat[blanks[cur]]){x.used=1;cur++;beep(1);draw();
+    if(cur>=blanks.length){addPts(15);best('bk',Math.max(S.best.bk||0,lv+1));$('#ob').innerHTML=`<div class="fb r"><strong>${one(PRAISE)}</strong>${lv<2?'מוכנה לשלב הבא? יהיו יותר מילים חסרות.':'אמרת את כל הפסוקים בעל פה!'}</div><div class="nav"><button class="btn ghost" id="ag">שוב</button>${lv<2?`<button class="btn" id="up">לשלב ${lv+2}</button>`:''}</div>`;$('#ag').onclick=()=>gBK(lv);if(lv<2)$('#up').onclick=()=>gBK(lv+1)}}
+   else{beep(0);b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake')}});
+ };draw();
+}
+function gExam(){
+ const m=shell('מבחן לדוגמה','10 שאלות מכל הפרקים');
+ m.innerHTML=`<div class="card" style="--c:#24304a"><div class="qh"><h2>מבחן לדוגמה</h2></div><div class="cb intro"><p>6 שאלות בחירה ו-4 שאלות פתוחות, כמו במבחן בכיתה.</p><p>בשאלה פתוחה כותבים את התשובה על דף או אומרים אותה בקול, ואז לוחצים "הצג תשובה" ובודקים בכנות כמה ידעת.</p><button class="btn wide" id="go">מתחילים</button></div></div>`;
+ $('#go').onclick=()=>{
+  const m1=T.map(t=>pick(MI().filter(x=>x.tp==t.id),1)[0]);const mc=shuffle([...m1,...pick(MI().filter(x=>!m1.includes(x)&&!m1.some(y=>y.id==x.id)),6-m1.length)]);
+  const op=pick(T,4).map(t=>{const i=Math.floor(Math.random()*t.cards.length);return allCards(t.id)[i]});
+  runSeq(m,[...mc,...op],(s,n)=>{const sc=Math.round(s/n*100);best('exam',sc);finish(m,{h:`ציון: ${sc}`,p:msg(s/n)+(S.mist.length?` בחזרה על הטעויות מחכות ${S.mist.length} שאלות.`:''),again:gExam,next:S.mist.length?{l:'לחזרה על הטעויות',f:gRev}:null})});
+ };
+}
+function gRev(){
+ const m=shell('חזרה על הטעויות','עונים נכון, והשאלה יורדת מהרשימה');
+ const items=S.mist.map(byId).filter(Boolean);
+ if(!items.length)return finish(m,{h:'אין טעויות!',p:'כל מה שטעית בו כבר תוקן. אפשר לשחק עוד משחק או לעשות מבחן לדוגמה.'});
+ runSeq(m,shuffle(items),(s,n)=>finish(m,{h:`תיקנת ${s} מתוך ${n}`,p:S.mist.length?`נשארו עוד ${S.mist.length}. עוד סבב?`:'הרשימה ריקה. כל הכבוד!',again:S.mist.length?gRev:null}),true);
+}
+
+const boot=d=>{if(d&&d.done)S=Object.assign(S,d);home()};
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

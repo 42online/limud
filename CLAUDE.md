@@ -21,5 +21,11 @@ Personal project, not a 42 job: no client and no credits. Study sites for two ki
 - Progress is stored in the browser's localStorage, on each device separately.
 - Every page has `noindex` so it won't show up in searches.
 
+## Notes
+- Abita (abita.co.il) has summaries by chapter, but it explicitly forbids copying or storing its content. Don't take text from there. Write from the verses themselves (Sefaria API, public domain).
+- Netta's page is in feminine forms (msg, "כמה תספיקי", "מוכנה"). When copying a template between the kids, switch the forms.
+- The drawing at the top of the page is cropped on a phone (slice): keep the important parts between x=200 and x=600 out of 800.
+
 ## Done
+- 13.12.26: Netta, Joshua chapters 3 to 5, 3rd grade (religious state school). Content written from the verses, 5 topics. The memorization game holds three verses (3:5, 4:6, 5:15).
 - 13.12.26: Itamar, Parashat Naso, chapters 5 to 7. Questions 1 to 13 from the teacher. Question 1a and 15 to 22 added from the verses and Rashi, waiting for the parent's check.

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>לומדים למבחן</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1320);--ink:light-dark(#141a2e,#eef1f8);--mute:light-dark(#566078,#a7b0c4)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Rubik,"Segoe UI",Arial,sans-serif;display:flex;flex-direction:column}
+h1{font-family:"Secular One",Rubik,sans-serif;font-weight:400;line-height:1.1;margin:0;font-size:clamp(38px,7vw,60px)}
+header{padding:clamp(28px,5vw,56px) max(5vw,16px) 20px;text-align:center}
+header p{color:var(--mute);margin:8px 0 0;font-size:19px}
+.kids{flex:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;padding:16px max(5vw,16px) 40px;max-width:900px;width:100%;margin:0 auto;align-content:start}
+.kid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:min(46vh,340px);border-radius:28px;background:var(--c);color:#fff;text-decoration:none;transition:transform .15s}
+.kid:hover{transform:translateY(-4px)}
+.kid:focus-visible{outline:4px solid #f5c230;outline-offset:3px}
+.kid span{width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font:56px "Secular One",sans-serif}
+.kid b{font:clamp(34px,6vw,46px) "Secular One",sans-serif;font-weight:400}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><h1>לומדים למבחן</h1><p>מי לומד היום?</p></header>
+<nav class="kids">
+<a class="kid" href="itamar/" style="--c:#1d5fd1"><span>א</span><b>איתמר</b></a>
+<a class="kid" href="neta/" style="--c:#c2185b"><span>נ</span><b>נטע</b></a>
+</nav>
+</body>
+</html>

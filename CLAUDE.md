@@ -17,6 +17,7 @@ Personal project, not a 42 job: no client and no credits. Study sites for two ki
 5. Test in the browser on a phone (375px), then `git push`. Pages updates within about a minute.
 
 ## Content rules
+- When the teacher sends a sheet with answers: the page holds only the sheet's questions and answers, in its wording. Not adding answers of our own, and the quiz and games ask only about what's in the answers.
 - The teacher's answers as written (typo fixes only). An answer missing from the material and added from the source gets flagged to the parent in chat, not on the page.
 - Progress is stored in the browser's localStorage, on each device separately.
 - Every page has `noindex` so it won't show up in searches.
@@ -30,3 +31,4 @@ Personal project, not a 42 job: no client and no credits. Study sites for two ki
 - 13.12.26: Netta, Joshua chapters 3 to 5, 3rd grade (religious state school). Content written from the verses, 5 topics. The memorization game holds three verses (3:5, 4:6, 5:15).
 - 13.12.26: Itamar, Parashat Naso, chapters 5 to 7. Questions 1 to 13 from the teacher.
 - 15.12.26: The teacher sent the rest of the answers by email (a docx in the parent's personal Gmail). Questions 14 to 22 replaced with the teacher's wording, plus matching questions and games. Question 1a (the leading words) is still my own: there is no answer in the file.
+- 15.12.26: At the parent's request, Itamar's Naso test holds only the questions and answers from the teacher's sheet, in its wording. Question 1a (no answer on the sheet) and quiz items that aren't from the sheet were removed. The only exception: the text of Birkat Kohanim, because question 16 asks to memorize it.
